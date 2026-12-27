@@ -1,0 +1,5 @@
+{
+  "filter_paths": "node_modules|contracts/mocks|contracts/legacy",
+  "detectors_to_exclude": "timestamp,naming-convention,solc-version,assembly,pragma",
+  "skip_clean": true
+}

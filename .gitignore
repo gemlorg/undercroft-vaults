@@ -1,0 +1,16 @@
+node_modules
+artifacts
+cache
+typechain-types
+coverage
+coverage.json
+.env
+gasReporterOutput.json
+
+# local and forked networks, see README
+.openzeppelin/unknown-*.json
+.openzeppelin/tmp
+
+.DS_Store
+.idea
+.vscode

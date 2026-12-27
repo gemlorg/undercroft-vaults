@@ -1,0 +1,56 @@
+{
+  "name": "undercroft-vaults",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Multi-strategy ERC-4626 yield vault with a redemption queue",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22 <27"
+  },
+  "scripts": {
+    "clean": "hardhat clean",
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "test:gas": "REPORT_GAS=true hardhat test",
+    "coverage": "hardhat coverage",
+    "typecheck": "hardhat compile && tsc --noEmit",
+    "lint": "npm run lint:sol && npm run lint:format",
+    "lint:sol": "solhint --max-warnings 0 'contracts/**/*.sol'",
+    "lint:format": "prettier --check .",
+    "format": "prettier --write .",
+    "slither": "slither . --config-file slither.config.json",
+    "deploy:local": "hardhat run scripts/deploy.ts --network localhost",
+    "deploy:dry": "hardhat run scripts/deploy.ts",
+    "upgrade:dry": "hardhat run scripts/upgrade-to-v2.ts"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-chai-matchers": "2.1.2",
+    "@nomicfoundation/hardhat-ethers": "3.1.4",
+    "@nomicfoundation/hardhat-ignition-ethers": "0.15.17",
+    "@nomicfoundation/hardhat-network-helpers": "1.1.2",
+    "@nomicfoundation/hardhat-toolbox": "6.1.2",
+    "@nomicfoundation/hardhat-verify": "2.1.4",
+    "@openzeppelin/hardhat-upgrades": "3.9.1",
+    "@typechain/ethers-v6": "0.5.1",
+    "@typechain/hardhat": "9.1.0",
+    "@types/chai": "4.3.20",
+    "@types/mocha": "10.0.10",
+    "@types/node": "22.20.8",
+    "chai": "4.5.0",
+    "dotenv": "16.6.1",
+    "ethers": "6.18.0",
+    "hardhat": "2.30.0",
+    "hardhat-gas-reporter": "2.3.0",
+    "prettier": "3.10.3",
+    "prettier-plugin-solidity": "2.5.0",
+    "solhint": "6.2.5",
+    "solidity-coverage": "0.8.17",
+    "ts-node": "10.9.2",
+    "typechain": "8.3.2",
+    "typescript": "5.9.3"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "5.4.0",
+    "@openzeppelin/contracts-upgradeable": "5.4.0"
+  }
+}
