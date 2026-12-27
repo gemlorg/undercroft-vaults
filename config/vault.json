@@ -1,0 +1,8 @@
+{
+  "name": "Undercroft USDC Vault",
+  "symbol": "ucUSDC",
+  "performanceFeeBps": 1000,
+  "managementFeeBps": 100,
+  "depositCap": "10000000",
+  "minRequestShares": "10"
+}
